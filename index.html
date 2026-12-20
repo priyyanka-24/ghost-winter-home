@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width, initial-scale=1"
+  /><title>GHOST · Winter home</title
+  ><link rel="stylesheet" href="/style.css" />
+  <header>
+    <strong>✳　G H O S T</strong>
+    <nav></nav>
+    <button class="help" onclick="send('help')">I need help</button>
+  </header>
+  <main>
+    <div id="intro">
+      <div class="welcome">
+        <small>G H O S T　 /　 WINTER EDITION</small>
+        <h1>A home that<br />understands you.</h1>
+        <p>
+          Walk through a winter morning with Meera.<br />Warm a room, follow a
+          routine or check in.
+        </p>
+        <button class="dark" onclick="join()">Try Demo →</button>
+        <p><small>Interactive simulation · No sign-in required</small></p>
+      </div>
+      <div id="preview"></div>
+    </div>
+    <section hidden id="app">
+      <div class="row">
+        <h1 id="greeting"></h1>
+        <span id="time"></span>
+      </div>
+      <div class="assistant">
+        <button
+          aria-label="Speak to GHOST"
+          id="orb"
+          onclick="listen()"
+        ></button>
+        <div style="flex: 1">
+          <small id="state">GHOST · Browser speech fallback</small>
+          <div aria-live="polite" id="answer">
+            Good to see you, Meera. Which room shall we prepare?
+          </div>
+          <form onsubmit="event.preventDefault();ask()">
+            <input
+              aria-label="Message GHOST"
+              id="query"
+              required
+              maxlength="800"
+              placeholder="Ask anything or control your home…"
+            /><button>Send ↗</button>
+          </form>
+          <div id="hints">
+            <button id="talk" onclick="listen()">Tap to speak</button
+            ><button onclick="clip()">Record a clip</button
+            ><button onclick="quick('What is happening at home?')">
+              Home update
+            </button>
+          </div>
+          <div id="micNote" role="status"></div>
+          <small id="source"></small>
+        </div>
+        <div>
+          <button onclick="mute()" id="voice">Hear replies</button
+          ><button onclick="interrupt()">Stop audio</button
+          ><button onclick="send('ok')">I'm okay</button>
+        </div>
+      </div>
+      <div id="thread"></div>
+      <div id="alert"></div>
+      <div id="view"></div>
+      <details>
+        <summary>Recent conversations & actions</summary>
+        <div id="chat"></div>
+      </details>
+    </section>
+    <footer>
+      GHOST · Guardian for Household Observation, Safety and Trends　 /　 Tap to
+      speak uses browser recognition. Open-ended questions may go to Amazon
+      Bedrock in the US. Avoid personal data. Synthetic demo only · Virtual
+      appliances · No external alerts or emergency services
+    </footer>
+  </main>
+  <script src="/ui.js"></script>
+</html>

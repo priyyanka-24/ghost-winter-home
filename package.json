@@ -1,0 +1,24 @@
+{
+  "name": "ghost-winter-home",
+  "version": "3.1.0",
+  "private": true,
+  "type": "module",
+  "description": "A voice-enabled smart home simulation for winter comfort and resident check-ins",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node server.mjs",
+    "build": "node build.mjs && node console-build.mjs",
+    "test": "node --test tests/engine.test.mjs",
+    "test:browser": "node scripts/browser-tests.mjs",
+    "evaluate": "node evaluate.mjs",
+    "verify": "npm test && npm run build",
+    "format": "prettier --write *.js *.mjs *.html *.css tests/* scripts/*.mjs"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2",
+    "playwright-core": "1.66.1",
+    "prettier": "3.6.2"
+  }
+}

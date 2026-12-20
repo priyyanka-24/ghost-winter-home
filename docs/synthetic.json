@@ -1,0 +1,3132 @@
+[
+ {
+  "profile": 0,
+  "weekend": false,
+  "w": 420,
+  "seen": [],
+  "outage": false,
+  "away": false,
+  "delay": 0,
+  "guest": false,
+  "positive": true
+ },
+ {
+  "profile": 1,
+  "weekend": false,
+  "w": 390,
+  "seen": [
+   433,
+   448,
+   474
+  ],
+  "outage": false,
+  "away": false,
+  "delay": 60,
+  "guest": false,
+  "positive": false
+ },
+ {
+  "profile": 2,
+  "weekend": false,
+  "w": 450,
+  "seen": [
+   437
+  ],
+  "outage": false,
+  "away": false,
+  "delay": 0,
+  "guest": false,
+  "positive": true
+ },
+ {
+  "profile": 3,
+  "weekend": false,
+  "w": 840,
+  "seen": [
+   850
+  ],
+  "outage": false,
+  "away": false,
+  "delay": 0,
+  "guest": false,
+  "positive": true
+ },
+ {
+  "profile": 0,
+  "weekend": false,
+  "w": 420,
+  "seen": [],
+  "outage": false,
+  "away": false,
+  "delay": 0,
+  "guest": false,
+  "positive": true
+ },
+ {
+  "profile": 1,
+  "weekend": true,
+  "w": 440,
+  "seen": [
+   474
+  ],
+  "outage": false,
+  "away": false,
+  "delay": 0,
+  "guest": false,
+  "positive": true
+ },
+ {
+  "profile": 2,
+  "weekend": true,
+  "w": 500,
+  "seen": [],
+  "outage": false,
+  "away": false,
+  "delay": 0,
+  "guest": true,
+  "positive": false
+ },
+ {
+  "profile": 3,
+  "weekend": false,
+  "w": 840,
+  "seen": [
+   860,
+   875,
+   901
+  ],
+  "outage": false,
+  "away": false,
+  "delay": 0,
+  "guest": false,
+  "positive": false
+ },
+ {
+  "profile": 0,
+  "weekend": false,
+  "w": 420,
+  "seen": [],
+  "outage": true,
+  "away": false,
+  "delay": 0,
+  "guest": false,
+  "positive": false
+ },
+ {
+  "profile": 1,
+  "weekend": false,
+  "w": 390,
+  "seen": [
+   398
+  ],
+  "outage": false,
+  "away": false,
+  "delay": 0,
+  "guest": false,
+  "positive": true
+ },
+ {
+  "profile": 2,
+  "weekend": false,
+  "w": 450,
+  "seen": [],
+  "outage": false,
+  "away": false,
+  "delay": 0,
+  "guest": false,
+  "positive": true
+ },
+ {
+  "profile": 3,
+  "weekend": false,
+  "w": 840,
+  "seen": [],
+  "outage": false,
+  "away": false,
+  "delay": 0,
+  "guest": false,
+  "positive": true
+ },
+ {
+  "profile": 0,
+  "weekend": true,
+  "w": 470,
+  "seen": [
+   449
+  ],
+  "outage": false,
+  "away": false,
+  "delay": 0,
+  "guest": false,
+  "positive": true
+ },
+ {
+  "profile": 1,
+  "weekend": true,
+  "w": 440,
+  "seen": [],
+  "outage": false,
+  "away": true,
+  "delay": 0,
+  "guest": false,
+  "positive": false
+ },
+ {
+  "profile": 2,
+  "weekend": false,
+  "w": 450,
+  "seen": [
+   535,
+   550,
+   576
+  ],
+  "outage": false,
+  "away": false,
+  "delay": 60,
+  "guest": false,
+  "positive": false
+ },
+ {
+  "profile": 3,
+  "weekend": false,
+  "w": 840,
+  "seen": [
+   866
+  ],
+  "outage": false,
+  "away": false,
+  "delay": 0,
+  "guest": false,
+  "positive": true
+ },
+ {
+  "profile": 0,
+  "weekend": false,
+  "w": 420,
+  "seen": [
+   461,
+   476,
+   502
+  ],
+  "outage": false,
+  "away": false,
+  "delay": 60,
+  "guest": false,
+  "positive": false
+ },
+ {
+  "profile": 1,
+  "weekend": false,
+  "w": 390,
+  "seen": [],
+  "outage": false,
+  "away": false,
+  "delay": 0,
+  "guest": false,
+  "positive": true
+ },
+ {
+  "profile": 2,
+  "weekend": false,
+  "w": 450,
+  "seen": [
+   444
+  ],
+  "outage": false,
+  "away": false,
+  "delay": 0,
+  "guest": false,
+  "positive": true
+ },
+ {
+  "profile": 3,
+  "weekend": true,
+  "w": 890,
+  "seen": [],
+  "outage": false,
+  "away": true,
+  "delay": 0,
+  "guest": false,
+  "positive": false
+ },
+ {
+  "profile": 0,
+  "weekend": true,
+  "w": 470,
+  "seen": [
+   468,
+   483,
+   509
+  ],
+  "outage": false,
+  "away": false,
+  "delay": 0,
+  "guest": false,
+  "positive": false
+ },
+ {
+  "profile": 1,
+  "weekend": false,
+  "w": 390,
+  "seen": [],
+  "outage": true,
+  "away": false,
+  "delay": 0,
+  "guest": false,
+  "positive": false
+ },
+ {
+  "profile": 2,
+  "weekend": false,
+  "w": 450,
+  "seen": [
+   490,
+   505,
+   531
+  ],
+  "outage": false,
+  "away": false,
+  "delay": 60,
+  "guest": false,
+  "positive": false
+ },
+ {
+  "profile": 3,
+  "weekend": false,
+  "w": 840,
+  "seen": [
+   835
+  ],
+  "outage": false,
+  "away": false,
+  "delay": 0,
+  "guest": false,
+  "positive": true
+ },
+ {
+  "profile": 0,
+  "weekend": false,
+  "w": 420,
+  "seen": [],
+  "outage": true,
+  "away": false,
+  "delay": 0,
+  "guest": false,
+  "positive": false
+ },
+ {
+  "profile": 1,
+  "weekend": false,
+  "w": 390,
+  "seen": [
+   383,
+   398,
+   424
+  ],
+  "outage": false,
+  "away": false,
+  "delay": 0,
+  "guest": false,
+  "positive": false
+ },
+ {
+  "profile": 2,
+  "weekend": true,
+  "w": 500,
+  "seen": [],
+  "outage": false,
+  "away": false,
+  "delay": 0,
+  "guest": false,
+  "positive": true
+ },
+ {
+  "profile": 3,
+  "weekend": true,
+  "w": 890,
+  "seen": [
+   884
+  ],
+  "outage": false,
+  "away": false,
+  "delay": 0,
+  "guest": false,
+  "positive": true
+ },
+ {
+  "profile": 0,
+  "weekend": false,
+  "w": 420,
+  "seen": [
+   435
+  ],
+  "outage": false,
+  "away": false,
+  "delay": 0,
+  "guest": false,
+  "positive": true
+ },
+ {
+  "profile": 1,
+  "weekend": false,
+  "w": 390,
+  "seen": [
+   400
+  ],
+  "outage": false,
+  "away": false,
+  "delay": 0,
+  "guest": false,
+  "positive": true
+ },
+ {
+  "profile": 2,
+  "weekend": false,
+  "w": 450,
+  "seen": [],
+  "outage": true,
+  "away": false,
+  "delay": 0,
+  "guest": false,
+  "positive": false
+ },
+ {
+  "profile": 3,
+  "weekend": false,
+  "w": 840,
+  "seen": [
+   838,
+   853,
+   879
+  ],
+  "outage": false,
+  "away": false,
+  "delay": 0,
+  "guest": false,
+  "positive": false
+ },
+ {
+  "profile": 0,
+  "weekend": false,
+  "w": 420,
+  "seen": [],
+  "outage": true,
+  "away": false,
+  "delay": 0,
+  "guest": false,
+  "positive": false
+ },
+ {
+  "profile": 1,
+  "weekend": true,
+  "w": 440,
+  "seen": [],
+  "outage": false,
+  "away": false,
+  "delay": 0,
+  "guest": false,
+  "positive": true
+ },
+ {
+  "profile": 2,
+  "weekend": true,
+  "w": 500,
+  "seen": [],
+  "outage": true,
+  "away": false,
+  "delay": 0,
+  "guest": false,
+  "positive": false
+ },
+ {
+  "profile": 3,
+  "weekend": false,
+  "w": 840,
+  "seen": [],
+  "outage": false,
+  "away": false,
+  "delay": 0,
+  "guest": true,
+  "positive": false
+ },
+ {
+  "profile": 0,
+  "weekend": false,
+  "w": 420,
+  "seen": [
+   455,
+   470,
+   496
+  ],
+  "outage": false,
+  "away": false,
+  "delay": 60,
+  "guest": false,
+  "positive": false
+ },
+ {
+  "profile": 1,
+  "weekend": false,
+  "w": 390,
+  "seen": [
+   406,
+   421,
+   447
+  ],
+  "outage": false,
+  "away": false,
+  "delay": 0,
+  "guest": false,
+  "positive": false
+ },
+ {
+  "profile": 2,
+  "weekend": false,
+  "w": 450,
+  "seen": [
+   462,
+   477,
+   503
+  ],
+  "outage": false,
+  "away": false,
+  "delay": 0,
+  "guest": false,
+  "positive": false
+ },
+ {
+  "profile": 3,
+  "weekend": false,
+  "w": 840,
+  "seen": [],
+  "outage": false,
+  "away": false,
+  "delay": 0,
+  "guest": true,
+  "positive": false
+ },
+ {
+  "profile": 0,
+  "weekend": true,
+  "w": 470,
+  "seen": [],
+  "outage": true,
+  "away": false,
+  "delay": 0,
+  "guest": false,
+  "positive": false
+ },
+ {
+  "profile": 1,
+  "weekend": true,
+  "w": 440,
+  "seen": [],
+  "outage": false,
+  "away": false,
+  "delay": 0,
+  "guest": false,
+  "positive": true
+ },
+ {
+  "profile": 2,
+  "weekend": false,
+  "w": 450,
+  "seen": [
+   467
+  ],
+  "outage": false,
+  "away": false,
+  "delay": 0,
+  "guest": false,
+  "positive": true
+ },
+ {
+  "profile": 3,
+  "weekend": false,
+  "w": 840,
+  "seen": [],
+  "outage": false,
+  "away": false,
+  "delay": 0,
+  "guest": true,
+  "positive": false
+ },
+ {
+  "profile": 0,
+  "weekend": false,
+  "w": 420,
+  "seen": [],
+  "outage": false,
+  "away": true,
+  "delay": 0,
+  "guest": false,
+  "positive": false
+ },
+ {
+  "profile": 1,
+  "weekend": false,
+  "w": 390,
+  "seen": [
+   382,
+   397,
+   423
+  ],
+  "outage": false,
+  "away": false,
+  "delay": 0,
+  "guest": false,
+  "positive": false
+ },
+ {
+  "profile": 2,
+  "weekend": false,
+  "w": 450,
+  "seen": [
+   430,
+   445,
+   471
+  ],
+  "outage": false,
+  "away": false,
+  "delay": 0,
+  "guest": false,
+  "positive": false
+ },
+ {
+  "profile": 3,
+  "weekend": true,
+  "w": 890,
+  "seen": [],
+  "outage": false,
+  "away": false,
+  "delay": 0,
+  "guest": true,
+  "positive": false
+ },
+ {
+  "profile": 0,
+  "weekend": true,
+  "w": 470,
+  "seen": [
+   460,
+   475,
+   501
+  ],
+  "outage": false,
+  "away": false,
+  "delay": 0,
+  "guest": false,
+  "positive": false
+ },
+ {
+  "profile": 1,
+  "weekend": false,
+  "w": 390,
+  "seen": [],
+  "outage": false,
+  "away": false,
+  "delay": 0,
+  "guest": false,
+  "positive": true
+ },
+ {
+  "profile": 2,
+  "weekend": false,
+  "w": 450,
+  "seen": [
+   485,
+   500,
+   526
+  ],
+  "outage": false,
+  "away": false,
+  "delay": 0,
+  "guest": false,
+  "positive": false
+ },
+ {
+  "profile": 3,
+  "weekend": false,
+  "w": 840,
+  "seen": [],
+  "outage": false,
+  "away": false,
+  "delay": 0,
+  "guest": true,
+  "positive": false
+ },
+ {
+  "profile": 0,
+  "weekend": false,
+  "w": 420,
+  "seen": [],
+  "outage": false,
+  "away": false,
+  "delay": 0,
+  "guest": true,
+  "positive": false
+ },
+ {
+  "profile": 1,
+  "weekend": false,
+  "w": 390,
+  "seen": [],
+  "outage": false,
+  "away": false,
+  "delay": 0,
+  "guest": false,
+  "positive": true
+ },
+ {
+  "profile": 2,
+  "weekend": true,
+  "w": 500,
+  "seen": [],
+  "outage": true,
+  "away": false,
+  "delay": 0,
+  "guest": false,
+  "positive": false
+ },
+ {
+  "profile": 3,
+  "weekend": true,
+  "w": 890,
+  "seen": [
+   962,
+   977,
+   1003
+  ],
+  "outage": false,
+  "away": false,
+  "delay": 60,
+  "guest": false,
+  "positive": false
+ },
+ {
+  "profile": 0,
+  "weekend": false,
+  "w": 420,
+  "seen": [],
+  "outage": false,
+  "away": true,
+  "delay": 0,
+  "guest": false,
+  "positive": false
+ },
+ {
+  "profile": 1,
+  "weekend": false,
+  "w": 390,
+  "seen": [],
+  "outage": false,
+  "away": false,
+  "delay": 0,
+  "guest": true,
+  "positive": false
+ },
+ {
+  "profile": 2,
+  "weekend": false,
+  "w": 450,
+  "seen": [
+   443,
+   458,
+   484
+  ],
+  "outage": false,
+  "away": false,
+  "delay": 0,
+  "guest": false,
+  "positive": false
+ },
+ {
+  "profile": 3,
+  "weekend": false,
+  "w": 840,
+  "seen": [
+   814
+  ],
+  "outage": false,
+  "away": false,
+  "delay": 0,
+  "guest": false,
+  "positive": true
+ },
+ {
+  "profile": 0,
+  "weekend": false,
+  "w": 420,
+  "seen": [
+   461,
+   476,
+   502
+  ],
+  "outage": false,
+  "away": false,
+  "delay": 60,
+  "guest": false,
+  "positive": false
+ },
+ {
+  "profile": 1,
+  "weekend": true,
+  "w": 440,
+  "seen": [
+   476,
+   491,
+   517
+  ],
+  "outage": false,
+  "away": false,
+  "delay": 0,
+  "guest": false,
+  "positive": false
+ },
+ {
+  "profile": 2,
+  "weekend": true,
+  "w": 500,
+  "seen": [
+   534,
+   549,
+   575
+  ],
+  "outage": false,
+  "away": false,
+  "delay": 60,
+  "guest": false,
+  "positive": false
+ },
+ {
+  "profile": 3,
+  "weekend": false,
+  "w": 840,
+  "seen": [
+   822,
+   837,
+   863
+  ],
+  "outage": false,
+  "away": false,
+  "delay": 0,
+  "guest": false,
+  "positive": false
+ },
+ {
+  "profile": 0,
+  "weekend": false,
+  "w": 420,
+  "seen": [],
+  "outage": false,
+  "away": false,
+  "delay": 0,
+  "guest": false,
+  "positive": true
+ },
+ {
+  "profile": 1,
+  "weekend": false,
+  "w": 390,
+  "seen": [
+   429,
+   444,
+   470
+  ],
+  "outage": false,
+  "away": false,
+  "delay": 60,
+  "guest": false,
+  "positive": false
+ },
+ {
+  "profile": 2,
+  "weekend": false,
+  "w": 450,
+  "seen": [
+   483,
+   498,
+   524
+  ],
+  "outage": false,
+  "away": false,
+  "delay": 0,
+  "guest": false,
+  "positive": false
+ },
+ {
+  "profile": 3,
+  "weekend": false,
+  "w": 840,
+  "seen": [
+   859,
+   874,
+   900
+  ],
+  "outage": false,
+  "away": false,
+  "delay": 0,
+  "guest": false,
+  "positive": false
+ },
+ {
+  "profile": 0,
+  "weekend": true,
+  "w": 470,
+  "seen": [],
+  "outage": true,
+  "away": false,
+  "delay": 0,
+  "guest": false,
+  "positive": false
+ },
+ {
+  "profile": 1,
+  "weekend": true,
+  "w": 440,
+  "seen": [],
+  "outage": false,
+  "away": true,
+  "delay": 0,
+  "guest": false,
+  "positive": false
+ },
+ {
+  "profile": 2,
+  "weekend": false,
+  "w": 450,
+  "seen": [],
+  "outage": false,
+  "away": false,
+  "delay": 0,
+  "guest": true,
+  "positive": false
+ },
+ {
+  "profile": 3,
+  "weekend": false,
+  "w": 840,
+  "seen": [
+   869,
+   884,
+   910
+  ],
+  "outage": false,
+  "away": false,
+  "delay": 0,
+  "guest": false,
+  "positive": false
+ },
+ {
+  "profile": 0,
+  "weekend": false,
+  "w": 420,
+  "seen": [],
+  "outage": false,
+  "away": false,
+  "delay": 0,
+  "guest": false,
+  "positive": true
+ },
+ {
+  "profile": 1,
+  "weekend": false,
+  "w": 390,
+  "seen": [
+   376,
+   391,
+   417
+  ],
+  "outage": false,
+  "away": false,
+  "delay": 0,
+  "guest": false,
+  "positive": false
+ },
+ {
+  "profile": 2,
+  "weekend": false,
+  "w": 450,
+  "seen": [
+   459,
+   474,
+   500
+  ],
+  "outage": false,
+  "away": false,
+  "delay": 0,
+  "guest": false,
+  "positive": false
+ },
+ {
+  "profile": 3,
+  "weekend": true,
+  "w": 890,
+  "seen": [],
+  "outage": true,
+  "away": false,
+  "delay": 0,
+  "guest": false,
+  "positive": false
+ },
+ {
+  "profile": 0,
+  "weekend": true,
+  "w": 470,
+  "seen": [
+   504,
+   519,
+   545
+  ],
+  "outage": false,
+  "away": false,
+  "delay": 0,
+  "guest": false,
+  "positive": false
+ },
+ {
+  "profile": 1,
+  "weekend": false,
+  "w": 390,
+  "seen": [
+   450,
+   465,
+   491
+  ],
+  "outage": false,
+  "away": false,
+  "delay": 60,
+  "guest": false,
+  "positive": false
+ },
+ {
+  "profile": 2,
+  "weekend": false,
+  "w": 450,
+  "seen": [
+   504,
+   519,
+   545
+  ],
+  "outage": false,
+  "away": false,
+  "delay": 60,
+  "guest": false,
+  "positive": false
+ },
+ {
+  "profile": 3,
+  "weekend": false,
+  "w": 840,
+  "seen": [],
+  "outage": false,
+  "away": false,
+  "delay": 0,
+  "guest": true,
+  "positive": false
+ },
+ {
+  "profile": 0,
+  "weekend": false,
+  "w": 420,
+  "seen": [
+   398
+  ],
+  "outage": false,
+  "away": false,
+  "delay": 0,
+  "guest": false,
+  "positive": true
+ },
+ {
+  "profile": 1,
+  "weekend": false,
+  "w": 390,
+  "seen": [],
+  "outage": false,
+  "away": false,
+  "delay": 0,
+  "guest": true,
+  "positive": false
+ },
+ {
+  "profile": 2,
+  "weekend": true,
+  "w": 500,
+  "seen": [
+   503,
+   518,
+   544
+  ],
+  "outage": false,
+  "away": false,
+  "delay": 0,
+  "guest": false,
+  "positive": false
+ },
+ {
+  "profile": 3,
+  "weekend": true,
+  "w": 890,
+  "seen": [
+   926,
+   941,
+   967
+  ],
+  "outage": false,
+  "away": false,
+  "delay": 60,
+  "guest": false,
+  "positive": false
+ },
+ {
+  "profile": 0,
+  "weekend": false,
+  "w": 420,
+  "seen": [],
+  "outage": false,
+  "away": false,
+  "delay": 0,
+  "guest": false,
+  "positive": true
+ },
+ {
+  "profile": 1,
+  "weekend": false,
+  "w": 390,
+  "seen": [
+   378,
+   393,
+   419
+  ],
+  "outage": false,
+  "away": false,
+  "delay": 0,
+  "guest": false,
+  "positive": false
+ },
+ {
+  "profile": 2,
+  "weekend": false,
+  "w": 450,
+  "seen": [
+   438
+  ],
+  "outage": false,
+  "away": false,
+  "delay": 0,
+  "guest": false,
+  "positive": true
+ },
+ {
+  "profile": 3,
+  "weekend": false,
+  "w": 840,
+  "seen": [
+   900,
+   915,
+   941
+  ],
+  "outage": false,
+  "away": false,
+  "delay": 60,
+  "guest": false,
+  "positive": false
+ },
+ {
+  "profile": 0,
+  "weekend": false,
+  "w": 420,
+  "seen": [
+   423
+  ],
+  "outage": false,
+  "away": false,
+  "delay": 0,
+  "guest": false,
+  "positive": true
+ },
+ {
+  "profile": 1,
+  "weekend": true,
+  "w": 440,
+  "seen": [
+   476,
+   491,
+   517
+  ],
+  "outage": false,
+  "away": false,
+  "delay": 0,
+  "guest": false,
+  "positive": false
+ },
+ {
+  "profile": 2,
+  "weekend": true,
+  "w": 500,
+  "seen": [],
+  "outage": false,
+  "away": true,
+  "delay": 0,
+  "guest": false,
+  "positive": false
+ },
+ {
+  "profile": 3,
+  "weekend": false,
+  "w": 840,
+  "seen": [],
+  "outage": true,
+  "away": false,
+  "delay": 0,
+  "guest": false,
+  "positive": false
+ },
+ {
+  "profile": 0,
+  "weekend": false,
+  "w": 420,
+  "seen": [
+   437
+  ],
+  "outage": false,
+  "away": false,
+  "delay": 0,
+  "guest": false,
+  "positive": true
+ },
+ {
+  "profile": 1,
+  "weekend": false,
+  "w": 390,
+  "seen": [],
+  "outage": true,
+  "away": false,
+  "delay": 0,
+  "guest": false,
+  "positive": false
+ },
+ {
+  "profile": 2,
+  "weekend": false,
+  "w": 450,
+  "seen": [
+   465,
+   480,
+   506
+  ],
+  "outage": false,
+  "away": false,
+  "delay": 0,
+  "guest": false,
+  "positive": false
+ },
+ {
+  "profile": 3,
+  "weekend": false,
+  "w": 840,
+  "seen": [],
+  "outage": false,
+  "away": false,
+  "delay": 0,
+  "guest": true,
+  "positive": false
+ },
+ {
+  "profile": 0,
+  "weekend": true,
+  "w": 470,
+  "seen": [
+   474,
+   489,
+   515
+  ],
+  "outage": false,
+  "away": false,
+  "delay": 0,
+  "guest": false,
+  "positive": false
+ },
+ {
+  "profile": 1,
+  "weekend": true,
+  "w": 440,
+  "seen": [
+   450,
+   465,
+   491
+  ],
+  "outage": false,
+  "away": false,
+  "delay": 0,
+  "guest": false,
+  "positive": false
+ },
+ {
+  "profile": 2,
+  "weekend": false,
+  "w": 450,
+  "seen": [
+   469,
+   484,
+   510
+  ],
+  "outage": false,
+  "away": false,
+  "delay": 0,
+  "guest": false,
+  "positive": false
+ },
+ {
+  "profile": 3,
+  "weekend": false,
+  "w": 840,
+  "seen": [
+   830,
+   845,
+   871
+  ],
+  "outage": false,
+  "away": false,
+  "delay": 0,
+  "guest": false,
+  "positive": false
+ },
+ {
+  "profile": 0,
+  "weekend": false,
+  "w": 420,
+  "seen": [],
+  "outage": false,
+  "away": false,
+  "delay": 0,
+  "guest": true,
+  "positive": false
+ },
+ {
+  "profile": 1,
+  "weekend": false,
+  "w": 390,
+  "seen": [
+   404,
+   419,
+   445
+  ],
+  "outage": false,
+  "away": false,
+  "delay": 0,
+  "guest": false,
+  "positive": false
+ },
+ {
+  "profile": 2,
+  "weekend": false,
+  "w": 450,
+  "seen": [
+   491,
+   506,
+   532
+  ],
+  "outage": false,
+  "away": false,
+  "delay": 60,
+  "guest": false,
+  "positive": false
+ },
+ {
+  "profile": 3,
+  "weekend": true,
+  "w": 890,
+  "seen": [],
+  "outage": false,
+  "away": false,
+  "delay": 0,
+  "guest": false,
+  "positive": true
+ },
+ {
+  "profile": 0,
+  "weekend": true,
+  "w": 470,
+  "seen": [],
+  "outage": true,
+  "away": false,
+  "delay": 0,
+  "guest": false,
+  "positive": false
+ },
+ {
+  "profile": 1,
+  "weekend": false,
+  "w": 390,
+  "seen": [],
+  "outage": false,
+  "away": true,
+  "delay": 0,
+  "guest": false,
+  "positive": false
+ },
+ {
+  "profile": 2,
+  "weekend": false,
+  "w": 450,
+  "seen": [],
+  "outage": false,
+  "away": true,
+  "delay": 0,
+  "guest": false,
+  "positive": false
+ },
+ {
+  "profile": 3,
+  "weekend": false,
+  "w": 840,
+  "seen": [
+   849
+  ],
+  "outage": false,
+  "away": false,
+  "delay": 0,
+  "guest": false,
+  "positive": true
+ },
+ {
+  "profile": 0,
+  "weekend": false,
+  "w": 420,
+  "seen": [],
+  "outage": false,
+  "away": true,
+  "delay": 0,
+  "guest": false,
+  "positive": false
+ },
+ {
+  "profile": 1,
+  "weekend": false,
+  "w": 390,
+  "seen": [],
+  "outage": true,
+  "away": false,
+  "delay": 0,
+  "guest": false,
+  "positive": false
+ },
+ {
+  "profile": 2,
+  "weekend": true,
+  "w": 500,
+  "seen": [
+   549,
+   564,
+   590
+  ],
+  "outage": false,
+  "away": false,
+  "delay": 60,
+  "guest": false,
+  "positive": false
+ },
+ {
+  "profile": 3,
+  "weekend": true,
+  "w": 890,
+  "seen": [
+   986,
+   1001,
+   1027
+  ],
+  "outage": false,
+  "away": false,
+  "delay": 60,
+  "guest": false,
+  "positive": false
+ },
+ {
+  "profile": 0,
+  "weekend": false,
+  "w": 420,
+  "seen": [],
+  "outage": false,
+  "away": true,
+  "delay": 0,
+  "guest": false,
+  "positive": false
+ },
+ {
+  "profile": 1,
+  "weekend": false,
+  "w": 390,
+  "seen": [
+   402,
+   417,
+   443
+  ],
+  "outage": false,
+  "away": false,
+  "delay": 0,
+  "guest": false,
+  "positive": false
+ },
+ {
+  "profile": 2,
+  "weekend": false,
+  "w": 450,
+  "seen": [
+   468,
+   483,
+   509
+  ],
+  "outage": false,
+  "away": false,
+  "delay": 0,
+  "guest": false,
+  "positive": false
+ },
+ {
+  "profile": 3,
+  "weekend": false,
+  "w": 840,
+  "seen": [],
+  "outage": false,
+  "away": true,
+  "delay": 0,
+  "guest": false,
+  "positive": false
+ },
+ {
+  "profile": 0,
+  "weekend": false,
+  "w": 420,
+  "seen": [],
+  "outage": true,
+  "away": false,
+  "delay": 0,
+  "guest": false,
+  "positive": false
+ },
+ {
+  "profile": 1,
+  "weekend": true,
+  "w": 440,
+  "seen": [],
+  "outage": true,
+  "away": false,
+  "delay": 0,
+  "guest": false,
+  "positive": false
+ },
+ {
+  "profile": 2,
+  "weekend": true,
+  "w": 500,
+  "seen": [
+   483,
+   498,
+   524
+  ],
+  "outage": false,
+  "away": false,
+  "delay": 0,
+  "guest": false,
+  "positive": false
+ },
+ {
+  "profile": 3,
+  "weekend": false,
+  "w": 840,
+  "seen": [],
+  "outage": true,
+  "away": false,
+  "delay": 0,
+  "guest": false,
+  "positive": false
+ },
+ {
+  "profile": 0,
+  "weekend": false,
+  "w": 420,
+  "seen": [],
+  "outage": true,
+  "away": false,
+  "delay": 0,
+  "guest": false,
+  "positive": false
+ },
+ {
+  "profile": 1,
+  "weekend": false,
+  "w": 390,
+  "seen": [
+   430,
+   445,
+   471
+  ],
+  "outage": false,
+  "away": false,
+  "delay": 60,
+  "guest": false,
+  "positive": false
+ },
+ {
+  "profile": 2,
+  "weekend": false,
+  "w": 450,
+  "seen": [],
+  "outage": true,
+  "away": false,
+  "delay": 0,
+  "guest": false,
+  "positive": false
+ },
+ {
+  "profile": 3,
+  "weekend": false,
+  "w": 840,
+  "seen": [],
+  "outage": false,
+  "away": false,
+  "delay": 0,
+  "guest": true,
+  "positive": false
+ },
+ {
+  "profile": 0,
+  "weekend": true,
+  "w": 470,
+  "seen": [
+   512,
+   527,
+   553
+  ],
+  "outage": false,
+  "away": false,
+  "delay": 60,
+  "guest": false,
+  "positive": false
+ },
+ {
+  "profile": 1,
+  "weekend": true,
+  "w": 440,
+  "seen": [
+   525,
+   540,
+   566
+  ],
+  "outage": false,
+  "away": false,
+  "delay": 60,
+  "guest": false,
+  "positive": false
+ },
+ {
+  "profile": 2,
+  "weekend": false,
+  "w": 450,
+  "seen": [],
+  "outage": false,
+  "away": true,
+  "delay": 0,
+  "guest": false,
+  "positive": false
+ },
+ {
+  "profile": 3,
+  "weekend": false,
+  "w": 840,
+  "seen": [
+   888,
+   903,
+   929
+  ],
+  "outage": false,
+  "away": false,
+  "delay": 60,
+  "guest": false,
+  "positive": false
+ },
+ {
+  "profile": 0,
+  "weekend": false,
+  "w": 420,
+  "seen": [],
+  "outage": false,
+  "away": false,
+  "delay": 0,
+  "guest": false,
+  "positive": true
+ },
+ {
+  "profile": 1,
+  "weekend": false,
+  "w": 390,
+  "seen": [],
+  "outage": false,
+  "away": false,
+  "delay": 0,
+  "guest": true,
+  "positive": false
+ },
+ {
+  "profile": 2,
+  "weekend": false,
+  "w": 450,
+  "seen": [],
+  "outage": false,
+  "away": false,
+  "delay": 0,
+  "guest": true,
+  "positive": false
+ },
+ {
+  "profile": 3,
+  "weekend": true,
+  "w": 890,
+  "seen": [
+   909,
+   924,
+   950
+  ],
+  "outage": false,
+  "away": false,
+  "delay": 0,
+  "guest": false,
+  "positive": false
+ },
+ {
+  "profile": 0,
+  "weekend": true,
+  "w": 470,
+  "seen": [
+   548,
+   563,
+   589
+  ],
+  "outage": false,
+  "away": false,
+  "delay": 60,
+  "guest": false,
+  "positive": false
+ },
+ {
+  "profile": 1,
+  "weekend": false,
+  "w": 390,
+  "seen": [],
+  "outage": true,
+  "away": false,
+  "delay": 0,
+  "guest": false,
+  "positive": false
+ },
+ {
+  "profile": 2,
+  "weekend": false,
+  "w": 450,
+  "seen": [],
+  "outage": false,
+  "away": false,
+  "delay": 0,
+  "guest": false,
+  "positive": true
+ },
+ {
+  "profile": 3,
+  "weekend": false,
+  "w": 840,
+  "seen": [
+   879,
+   894,
+   920
+  ],
+  "outage": false,
+  "away": false,
+  "delay": 60,
+  "guest": false,
+  "positive": false
+ },
+ {
+  "profile": 0,
+  "weekend": false,
+  "w": 420,
+  "seen": [
+   393,
+   408,
+   434
+  ],
+  "outage": false,
+  "away": false,
+  "delay": 0,
+  "guest": false,
+  "positive": false
+ },
+ {
+  "profile": 1,
+  "weekend": false,
+  "w": 390,
+  "seen": [],
+  "outage": true,
+  "away": false,
+  "delay": 0,
+  "guest": false,
+  "positive": false
+ },
+ {
+  "profile": 2,
+  "weekend": true,
+  "w": 500,
+  "seen": [
+   501,
+   516,
+   542
+  ],
+  "outage": false,
+  "away": false,
+  "delay": 0,
+  "guest": false,
+  "positive": false
+ },
+ {
+  "profile": 3,
+  "weekend": true,
+  "w": 890,
+  "seen": [
+   883,
+   898,
+   924
+  ],
+  "outage": false,
+  "away": false,
+  "delay": 0,
+  "guest": false,
+  "positive": false
+ },
+ {
+  "profile": 0,
+  "weekend": false,
+  "w": 420,
+  "seen": [],
+  "outage": false,
+  "away": true,
+  "delay": 0,
+  "guest": false,
+  "positive": false
+ },
+ {
+  "profile": 1,
+  "weekend": false,
+  "w": 390,
+  "seen": [],
+  "outage": false,
+  "away": true,
+  "delay": 0,
+  "guest": false,
+  "positive": false
+ },
+ {
+  "profile": 2,
+  "weekend": false,
+  "w": 450,
+  "seen": [],
+  "outage": false,
+  "away": false,
+  "delay": 0,
+  "guest": false,
+  "positive": true
+ },
+ {
+  "profile": 3,
+  "weekend": false,
+  "w": 840,
+  "seen": [
+   853,
+   868,
+   894
+  ],
+  "outage": false,
+  "away": false,
+  "delay": 0,
+  "guest": false,
+  "positive": false
+ },
+ {
+  "profile": 0,
+  "weekend": false,
+  "w": 420,
+  "seen": [
+   466,
+   481,
+   507
+  ],
+  "outage": false,
+  "away": false,
+  "delay": 60,
+  "guest": false,
+  "positive": false
+ },
+ {
+  "profile": 1,
+  "weekend": true,
+  "w": 440,
+  "seen": [
+   412,
+   427,
+   453
+  ],
+  "outage": false,
+  "away": false,
+  "delay": 0,
+  "guest": false,
+  "positive": false
+ },
+ {
+  "profile": 2,
+  "weekend": true,
+  "w": 500,
+  "seen": [
+   568,
+   583,
+   609
+  ],
+  "outage": false,
+  "away": false,
+  "delay": 60,
+  "guest": false,
+  "positive": false
+ },
+ {
+  "profile": 3,
+  "weekend": false,
+  "w": 840,
+  "seen": [],
+  "outage": false,
+  "away": false,
+  "delay": 0,
+  "guest": true,
+  "positive": false
+ },
+ {
+  "profile": 0,
+  "weekend": false,
+  "w": 420,
+  "seen": [
+   431
+  ],
+  "outage": false,
+  "away": false,
+  "delay": 0,
+  "guest": false,
+  "positive": true
+ },
+ {
+  "profile": 1,
+  "weekend": false,
+  "w": 390,
+  "seen": [
+   415,
+   430,
+   456
+  ],
+  "outage": false,
+  "away": false,
+  "delay": 0,
+  "guest": false,
+  "positive": false
+ },
+ {
+  "profile": 2,
+  "weekend": false,
+  "w": 450,
+  "seen": [],
+  "outage": false,
+  "away": false,
+  "delay": 0,
+  "guest": true,
+  "positive": false
+ },
+ {
+  "profile": 3,
+  "weekend": false,
+  "w": 840,
+  "seen": [
+   837
+  ],
+  "outage": false,
+  "away": false,
+  "delay": 0,
+  "guest": false,
+  "positive": true
+ },
+ {
+  "profile": 0,
+  "weekend": true,
+  "w": 470,
+  "seen": [
+   500
+  ],
+  "outage": false,
+  "away": false,
+  "delay": 0,
+  "guest": false,
+  "positive": true
+ },
+ {
+  "profile": 1,
+  "weekend": true,
+  "w": 440,
+  "seen": [
+   422,
+   437,
+   463
+  ],
+  "outage": false,
+  "away": false,
+  "delay": 0,
+  "guest": false,
+  "positive": false
+ },
+ {
+  "profile": 2,
+  "weekend": false,
+  "w": 450,
+  "seen": [
+   526,
+   541,
+   567
+  ],
+  "outage": false,
+  "away": false,
+  "delay": 60,
+  "guest": false,
+  "positive": false
+ },
+ {
+  "profile": 3,
+  "weekend": false,
+  "w": 840,
+  "seen": [],
+  "outage": false,
+  "away": false,
+  "delay": 0,
+  "guest": true,
+  "positive": false
+ },
+ {
+  "profile": 0,
+  "weekend": false,
+  "w": 420,
+  "seen": [
+   403,
+   418,
+   444
+  ],
+  "outage": false,
+  "away": false,
+  "delay": 0,
+  "guest": false,
+  "positive": false
+ },
+ {
+  "profile": 1,
+  "weekend": false,
+  "w": 390,
+  "seen": [
+   457,
+   472,
+   498
+  ],
+  "outage": false,
+  "away": false,
+  "delay": 60,
+  "guest": false,
+  "positive": false
+ },
+ {
+  "profile": 2,
+  "weekend": false,
+  "w": 450,
+  "seen": [],
+  "outage": false,
+  "away": false,
+  "delay": 0,
+  "guest": false,
+  "positive": true
+ },
+ {
+  "profile": 3,
+  "weekend": true,
+  "w": 890,
+  "seen": [
+   927,
+   942,
+   968
+  ],
+  "outage": false,
+  "away": false,
+  "delay": 60,
+  "guest": false,
+  "positive": false
+ },
+ {
+  "profile": 0,
+  "weekend": true,
+  "w": 470,
+  "seen": [],
+  "outage": false,
+  "away": true,
+  "delay": 0,
+  "guest": false,
+  "positive": false
+ },
+ {
+  "profile": 1,
+  "weekend": false,
+  "w": 390,
+  "seen": [
+   395,
+   410,
+   436
+  ],
+  "outage": false,
+  "away": false,
+  "delay": 0,
+  "guest": false,
+  "positive": false
+ },
+ {
+  "profile": 2,
+  "weekend": false,
+  "w": 450,
+  "seen": [
+   464
+  ],
+  "outage": false,
+  "away": false,
+  "delay": 0,
+  "guest": false,
+  "positive": true
+ },
+ {
+  "profile": 3,
+  "weekend": false,
+  "w": 840,
+  "seen": [
+   891,
+   906,
+   932
+  ],
+  "outage": false,
+  "away": false,
+  "delay": 60,
+  "guest": false,
+  "positive": false
+ },
+ {
+  "profile": 0,
+  "weekend": false,
+  "w": 420,
+  "seen": [
+   439
+  ],
+  "outage": false,
+  "away": false,
+  "delay": 0,
+  "guest": false,
+  "positive": true
+ },
+ {
+  "profile": 1,
+  "weekend": false,
+  "w": 390,
+  "seen": [],
+  "outage": false,
+  "away": false,
+  "delay": 0,
+  "guest": true,
+  "positive": false
+ },
+ {
+  "profile": 2,
+  "weekend": true,
+  "w": 500,
+  "seen": [
+   534,
+   549,
+   575
+  ],
+  "outage": false,
+  "away": false,
+  "delay": 0,
+  "guest": false,
+  "positive": false
+ },
+ {
+  "profile": 3,
+  "weekend": true,
+  "w": 890,
+  "seen": [
+   975,
+   990,
+   1016
+  ],
+  "outage": false,
+  "away": false,
+  "delay": 60,
+  "guest": false,
+  "positive": false
+ },
+ {
+  "profile": 0,
+  "weekend": false,
+  "w": 420,
+  "seen": [
+   479,
+   494,
+   520
+  ],
+  "outage": false,
+  "away": false,
+  "delay": 60,
+  "guest": false,
+  "positive": false
+ },
+ {
+  "profile": 1,
+  "weekend": false,
+  "w": 390,
+  "seen": [
+   453,
+   468,
+   494
+  ],
+  "outage": false,
+  "away": false,
+  "delay": 60,
+  "guest": false,
+  "positive": false
+ },
+ {
+  "profile": 2,
+  "weekend": false,
+  "w": 450,
+  "seen": [
+   428,
+   443,
+   469
+  ],
+  "outage": false,
+  "away": false,
+  "delay": 0,
+  "guest": false,
+  "positive": false
+ },
+ {
+  "profile": 3,
+  "weekend": false,
+  "w": 840,
+  "seen": [
+   870,
+   885,
+   911
+  ],
+  "outage": false,
+  "away": false,
+  "delay": 0,
+  "guest": false,
+  "positive": false
+ },
+ {
+  "profile": 0,
+  "weekend": false,
+  "w": 420,
+  "seen": [],
+  "outage": false,
+  "away": true,
+  "delay": 0,
+  "guest": false,
+  "positive": false
+ },
+ {
+  "profile": 1,
+  "weekend": true,
+  "w": 440,
+  "seen": [],
+  "outage": false,
+  "away": false,
+  "delay": 0,
+  "guest": false,
+  "positive": true
+ },
+ {
+  "profile": 2,
+  "weekend": true,
+  "w": 500,
+  "seen": [
+   528,
+   543,
+   569
+  ],
+  "outage": false,
+  "away": false,
+  "delay": 0,
+  "guest": false,
+  "positive": false
+ },
+ {
+  "profile": 3,
+  "weekend": false,
+  "w": 840,
+  "seen": [
+   873,
+   888,
+   914
+  ],
+  "outage": false,
+  "away": false,
+  "delay": 0,
+  "guest": false,
+  "positive": false
+ },
+ {
+  "profile": 0,
+  "weekend": false,
+  "w": 420,
+  "seen": [],
+  "outage": false,
+  "away": false,
+  "delay": 0,
+  "guest": true,
+  "positive": false
+ },
+ {
+  "profile": 1,
+  "weekend": false,
+  "w": 390,
+  "seen": [],
+  "outage": false,
+  "away": false,
+  "delay": 0,
+  "guest": true,
+  "positive": false
+ },
+ {
+  "profile": 2,
+  "weekend": false,
+  "w": 450,
+  "seen": [],
+  "outage": true,
+  "away": false,
+  "delay": 0,
+  "guest": false,
+  "positive": false
+ },
+ {
+  "profile": 3,
+  "weekend": false,
+  "w": 840,
+  "seen": [],
+  "outage": false,
+  "away": false,
+  "delay": 0,
+  "guest": true,
+  "positive": false
+ },
+ {
+  "profile": 0,
+  "weekend": true,
+  "w": 470,
+  "seen": [
+   516,
+   531,
+   557
+  ],
+  "outage": false,
+  "away": false,
+  "delay": 60,
+  "guest": false,
+  "positive": false
+ },
+ {
+  "profile": 1,
+  "weekend": true,
+  "w": 440,
+  "seen": [
+   442,
+   457,
+   483
+  ],
+  "outage": false,
+  "away": false,
+  "delay": 0,
+  "guest": false,
+  "positive": false
+ },
+ {
+  "profile": 2,
+  "weekend": false,
+  "w": 450,
+  "seen": [],
+  "outage": false,
+  "away": true,
+  "delay": 0,
+  "guest": false,
+  "positive": false
+ },
+ {
+  "profile": 3,
+  "weekend": false,
+  "w": 840,
+  "seen": [
+   907,
+   922,
+   948
+  ],
+  "outage": false,
+  "away": false,
+  "delay": 60,
+  "guest": false,
+  "positive": false
+ },
+ {
+  "profile": 0,
+  "weekend": false,
+  "w": 420,
+  "seen": [
+   432
+  ],
+  "outage": false,
+  "away": false,
+  "delay": 0,
+  "guest": false,
+  "positive": true
+ },
+ {
+  "profile": 1,
+  "weekend": false,
+  "w": 390,
+  "seen": [],
+  "outage": false,
+  "away": false,
+  "delay": 0,
+  "guest": false,
+  "positive": true
+ },
+ {
+  "profile": 2,
+  "weekend": false,
+  "w": 450,
+  "seen": [],
+  "outage": false,
+  "away": false,
+  "delay": 0,
+  "guest": false,
+  "positive": true
+ },
+ {
+  "profile": 3,
+  "weekend": true,
+  "w": 890,
+  "seen": [
+   882,
+   897,
+   923
+  ],
+  "outage": false,
+  "away": false,
+  "delay": 0,
+  "guest": false,
+  "positive": false
+ },
+ {
+  "profile": 0,
+  "weekend": true,
+  "w": 470,
+  "seen": [],
+  "outage": false,
+  "away": false,
+  "delay": 0,
+  "guest": true,
+  "positive": false
+ },
+ {
+  "profile": 1,
+  "weekend": false,
+  "w": 390,
+  "seen": [
+   418,
+   433,
+   459
+  ],
+  "outage": false,
+  "away": false,
+  "delay": 0,
+  "guest": false,
+  "positive": false
+ },
+ {
+  "profile": 2,
+  "weekend": false,
+  "w": 450,
+  "seen": [
+   460,
+   475,
+   501
+  ],
+  "outage": false,
+  "away": false,
+  "delay": 0,
+  "guest": false,
+  "positive": false
+ },
+ {
+  "profile": 3,
+  "weekend": false,
+  "w": 840,
+  "seen": [
+   871,
+   886,
+   912
+  ],
+  "outage": false,
+  "away": false,
+  "delay": 0,
+  "guest": false,
+  "positive": false
+ },
+ {
+  "profile": 0,
+  "weekend": false,
+  "w": 420,
+  "seen": [
+   395,
+   410,
+   436
+  ],
+  "outage": false,
+  "away": false,
+  "delay": 0,
+  "guest": false,
+  "positive": false
+ },
+ {
+  "profile": 1,
+  "weekend": false,
+  "w": 390,
+  "seen": [],
+  "outage": false,
+  "away": true,
+  "delay": 0,
+  "guest": false,
+  "positive": false
+ },
+ {
+  "profile": 2,
+  "weekend": true,
+  "w": 500,
+  "seen": [],
+  "outage": false,
+  "away": false,
+  "delay": 0,
+  "guest": false,
+  "positive": true
+ },
+ {
+  "profile": 3,
+  "weekend": true,
+  "w": 890,
+  "seen": [
+   868
+  ],
+  "outage": false,
+  "away": false,
+  "delay": 0,
+  "guest": false,
+  "positive": true
+ },
+ {
+  "profile": 0,
+  "weekend": false,
+  "w": 420,
+  "seen": [],
+  "outage": false,
+  "away": false,
+  "delay": 0,
+  "guest": false,
+  "positive": true
+ },
+ {
+  "profile": 1,
+  "weekend": false,
+  "w": 390,
+  "seen": [],
+  "outage": false,
+  "away": false,
+  "delay": 0,
+  "guest": true,
+  "positive": false
+ },
+ {
+  "profile": 2,
+  "weekend": false,
+  "w": 450,
+  "seen": [
+   505,
+   520,
+   546
+  ],
+  "outage": false,
+  "away": false,
+  "delay": 60,
+  "guest": false,
+  "positive": false
+ },
+ {
+  "profile": 3,
+  "weekend": false,
+  "w": 840,
+  "seen": [
+   828
+  ],
+  "outage": false,
+  "away": false,
+  "delay": 0,
+  "guest": false,
+  "positive": true
+ },
+ {
+  "profile": 0,
+  "weekend": false,
+  "w": 420,
+  "seen": [
+   401,
+   416,
+   442
+  ],
+  "outage": false,
+  "away": false,
+  "delay": 0,
+  "guest": false,
+  "positive": false
+ },
+ {
+  "profile": 1,
+  "weekend": true,
+  "w": 440,
+  "seen": [
+   448,
+   463,
+   489
+  ],
+  "outage": false,
+  "away": false,
+  "delay": 0,
+  "guest": false,
+  "positive": false
+ },
+ {
+  "profile": 2,
+  "weekend": true,
+  "w": 500,
+  "seen": [],
+  "outage": true,
+  "away": false,
+  "delay": 0,
+  "guest": false,
+  "positive": false
+ },
+ {
+  "profile": 3,
+  "weekend": false,
+  "w": 840,
+  "seen": [
+   856,
+   871,
+   897
+  ],
+  "outage": false,
+  "away": false,
+  "delay": 0,
+  "guest": false,
+  "positive": false
+ },
+ {
+  "profile": 0,
+  "weekend": false,
+  "w": 420,
+  "seen": [],
+  "outage": false,
+  "away": true,
+  "delay": 0,
+  "guest": false,
+  "positive": false
+ },
+ {
+  "profile": 1,
+  "weekend": false,
+  "w": 390,
+  "seen": [
+   408,
+   423,
+   449
+  ],
+  "outage": false,
+  "away": false,
+  "delay": 0,
+  "guest": false,
+  "positive": false
+ },
+ {
+  "profile": 2,
+  "weekend": false,
+  "w": 450,
+  "seen": [],
+  "outage": false,
+  "away": true,
+  "delay": 0,
+  "guest": false,
+  "positive": false
+ },
+ {
+  "profile": 3,
+  "weekend": false,
+  "w": 840,
+  "seen": [
+   848,
+   863,
+   889
+  ],
+  "outage": false,
+  "away": false,
+  "delay": 0,
+  "guest": false,
+  "positive": false
+ },
+ {
+  "profile": 0,
+  "weekend": true,
+  "w": 470,
+  "seen": [],
+  "outage": false,
+  "away": false,
+  "delay": 0,
+  "guest": true,
+  "positive": false
+ },
+ {
+  "profile": 1,
+  "weekend": true,
+  "w": 440,
+  "seen": [],
+  "outage": true,
+  "away": false,
+  "delay": 0,
+  "guest": false,
+  "positive": false
+ },
+ {
+  "profile": 2,
+  "weekend": false,
+  "w": 450,
+  "seen": [],
+  "outage": false,
+  "away": false,
+  "delay": 0,
+  "guest": false,
+  "positive": true
+ },
+ {
+  "profile": 3,
+  "weekend": false,
+  "w": 840,
+  "seen": [
+   845,
+   860,
+   886
+  ],
+  "outage": false,
+  "away": false,
+  "delay": 0,
+  "guest": false,
+  "positive": false
+ },
+ {
+  "profile": 0,
+  "weekend": false,
+  "w": 420,
+  "seen": [
+   513,
+   528,
+   554
+  ],
+  "outage": false,
+  "away": false,
+  "delay": 60,
+  "guest": false,
+  "positive": false
+ },
+ {
+  "profile": 1,
+  "weekend": false,
+  "w": 390,
+  "seen": [
+   415,
+   430,
+   456
+  ],
+  "outage": false,
+  "away": false,
+  "delay": 0,
+  "guest": false,
+  "positive": false
+ },
+ {
+  "profile": 2,
+  "weekend": false,
+  "w": 450,
+  "seen": [
+   512,
+   527,
+   553
+  ],
+  "outage": false,
+  "away": false,
+  "delay": 60,
+  "guest": false,
+  "positive": false
+ },
+ {
+  "profile": 3,
+  "weekend": true,
+  "w": 890,
+  "seen": [
+   923,
+   938,
+   964
+  ],
+  "outage": false,
+  "away": false,
+  "delay": 0,
+  "guest": false,
+  "positive": false
+ },
+ {
+  "profile": 0,
+  "weekend": true,
+  "w": 470,
+  "seen": [
+   476
+  ],
+  "outage": false,
+  "away": false,
+  "delay": 0,
+  "guest": false,
+  "positive": true
+ },
+ {
+  "profile": 1,
+  "weekend": false,
+  "w": 390,
+  "seen": [
+   399,
+   414,
+   440
+  ],
+  "outage": false,
+  "away": false,
+  "delay": 0,
+  "guest": false,
+  "positive": false
+ },
+ {
+  "profile": 2,
+  "weekend": false,
+  "w": 450,
+  "seen": [],
+  "outage": false,
+  "away": false,
+  "delay": 0,
+  "guest": true,
+  "positive": false
+ },
+ {
+  "profile": 3,
+  "weekend": false,
+  "w": 840,
+  "seen": [],
+  "outage": false,
+  "away": false,
+  "delay": 0,
+  "guest": false,
+  "positive": true
+ },
+ {
+  "profile": 0,
+  "weekend": false,
+  "w": 420,
+  "seen": [
+   440,
+   455,
+   481
+  ],
+  "outage": false,
+  "away": false,
+  "delay": 0,
+  "guest": false,
+  "positive": false
+ },
+ {
+  "profile": 1,
+  "weekend": false,
+  "w": 390,
+  "seen": [],
+  "outage": false,
+  "away": false,
+  "delay": 0,
+  "guest": false,
+  "positive": true
+ },
+ {
+  "profile": 2,
+  "weekend": true,
+  "w": 500,
+  "seen": [
+   504,
+   519,
+   545
+  ],
+  "outage": false,
+  "away": false,
+  "delay": 0,
+  "guest": false,
+  "positive": false
+ },
+ {
+  "profile": 3,
+  "weekend": true,
+  "w": 890,
+  "seen": [
+   865
+  ],
+  "outage": false,
+  "away": false,
+  "delay": 0,
+  "guest": false,
+  "positive": true
+ },
+ {
+  "profile": 0,
+  "weekend": false,
+  "w": 420,
+  "seen": [],
+  "outage": false,
+  "away": false,
+  "delay": 0,
+  "guest": false,
+  "positive": true
+ },
+ {
+  "profile": 1,
+  "weekend": false,
+  "w": 390,
+  "seen": [
+   411,
+   426,
+   452
+  ],
+  "outage": false,
+  "away": false,
+  "delay": 0,
+  "guest": false,
+  "positive": false
+ },
+ {
+  "profile": 2,
+  "weekend": false,
+  "w": 450,
+  "seen": [
+   440,
+   455,
+   481
+  ],
+  "outage": false,
+  "away": false,
+  "delay": 0,
+  "guest": false,
+  "positive": false
+ },
+ {
+  "profile": 3,
+  "weekend": false,
+  "w": 840,
+  "seen": [],
+  "outage": false,
+  "away": true,
+  "delay": 0,
+  "guest": false,
+  "positive": false
+ },
+ {
+  "profile": 0,
+  "weekend": false,
+  "w": 420,
+  "seen": [
+   473,
+   488,
+   514
+  ],
+  "outage": false,
+  "away": false,
+  "delay": 60,
+  "guest": false,
+  "positive": false
+ },
+ {
+  "profile": 1,
+  "weekend": true,
+  "w": 440,
+  "seen": [],
+  "outage": false,
+  "away": false,
+  "delay": 0,
+  "guest": true,
+  "positive": false
+ },
+ {
+  "profile": 2,
+  "weekend": true,
+  "w": 500,
+  "seen": [],
+  "outage": false,
+  "away": false,
+  "delay": 0,
+  "guest": true,
+  "positive": false
+ },
+ {
+  "profile": 3,
+  "weekend": false,
+  "w": 840,
+  "seen": [
+   894,
+   909,
+   935
+  ],
+  "outage": false,
+  "away": false,
+  "delay": 60,
+  "guest": false,
+  "positive": false
+ },
+ {
+  "profile": 0,
+  "weekend": false,
+  "w": 420,
+  "seen": [
+   437,
+   452,
+   478
+  ],
+  "outage": false,
+  "away": false,
+  "delay": 0,
+  "guest": false,
+  "positive": false
+ },
+ {
+  "profile": 1,
+  "weekend": false,
+  "w": 390,
+  "seen": [
+   419
+  ],
+  "outage": false,
+  "away": false,
+  "delay": 0,
+  "guest": false,
+  "positive": true
+ },
+ {
+  "profile": 2,
+  "weekend": false,
+  "w": 450,
+  "seen": [
+   441,
+   456,
+   482
+  ],
+  "outage": false,
+  "away": false,
+  "delay": 0,
+  "guest": false,
+  "positive": false
+ },
+ {
+  "profile": 3,
+  "weekend": false,
+  "w": 840,
+  "seen": [],
+  "outage": false,
+  "away": false,
+  "delay": 0,
+  "guest": false,
+  "positive": true
+ },
+ {
+  "profile": 0,
+  "weekend": true,
+  "w": 470,
+  "seen": [
+   464,
+   479,
+   505
+  ],
+  "outage": false,
+  "away": false,
+  "delay": 0,
+  "guest": false,
+  "positive": false
+ },
+ {
+  "profile": 1,
+  "weekend": true,
+  "w": 440,
+  "seen": [
+   460,
+   475,
+   501
+  ],
+  "outage": false,
+  "away": false,
+  "delay": 0,
+  "guest": false,
+  "positive": false
+ },
+ {
+  "profile": 2,
+  "weekend": false,
+  "w": 450,
+  "seen": [],
+  "outage": false,
+  "away": true,
+  "delay": 0,
+  "guest": false,
+  "positive": false
+ },
+ {
+  "profile": 3,
+  "weekend": false,
+  "w": 840,
+  "seen": [
+   827,
+   842,
+   868
+  ],
+  "outage": false,
+  "away": false,
+  "delay": 0,
+  "guest": false,
+  "positive": false
+ }
+]
